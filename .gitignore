@@ -1,0 +1,21 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+terraform.tfvars.json
+*.tfplan
+
+# Yandex Cloud
+yc-*
+
+# Ansible
+.env
+*.env
+*.vault
+
+# Secrets
+**/group_vars/all.yml
+**/hosts.yml
+ansible/venv
