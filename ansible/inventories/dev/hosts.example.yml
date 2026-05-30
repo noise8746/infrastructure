@@ -1,0 +1,11 @@
+all:
+  hosts:
+    filestorage-01:
+      ansible_host: <IP_ВМ>
+      ansible_user: ansible
+      ansible_ssh_private_key_file: /home/master/.ssh/ansible_control
+    
+    redmine-01:  # ← хост для Redmine
+      ansible_host: <IP_ВМ>
+      ansible_user: ansible
+      ansible_ssh_private_key_file: /home/master/.ssh/ansible_control

@@ -1,0 +1,7 @@
+# Общие переменные для всех хостов
+timezone: Europe/Moscow
+
+# Специфичные для Redmine
+redmine_domain_name: "redmine.домен.ru"
+redmine_db_password: "безопасный_пароль"
+redmine_secret_key: "генерируется_через_openssl_rand_-hex_64"

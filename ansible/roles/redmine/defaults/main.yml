@@ -1,0 +1,13 @@
+---
+# defaults file for redmine
+# Настройки Redmine
+redmine_domain_name: "redmine.example.com"  # переопределение в group_vars
+redmine_db_password: "changeme"
+redmine_secret_key: "changeme"
+
+# Пути на сервере
+redmine_project_dir: /opt/redmine
+nginx_conf_dir: /etc/nginx/sites-enabled
+
+# Порты
+redmine_container_port: 3000
