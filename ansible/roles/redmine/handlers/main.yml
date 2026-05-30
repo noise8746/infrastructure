@@ -1,0 +1,11 @@
+---
+# handlers file for redmine
+- name: restart redmine
+  community.docker.docker_compose_v2:
+    project_src: "{{ redmine_project_dir }}"
+    state: restarted
+
+- name: restart nginx
+  systemd:
+    name: nginx
+    state: restarted
